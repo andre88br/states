@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Robô de WhatsApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="marca">🤖 <span id="titulo-robo">Robô de WhatsApp</span></div>
+    <div class="selos">
+      <span id="selo-whatsapp" class="selo">WhatsApp: ...</span>
+      <span id="selo-ia" class="selo">IA: ...</span>
+    </div>
+  </header>
+
+  <nav>
+    <button data-aba="conexao" class="ativa">📱 Conexão</button>
+    <button data-aba="conhecimento">📚 Conhecimento</button>
+    <button data-aba="perguntas">❓ Perguntas</button>
+    <button data-aba="testar">💬 Testar</button>
+    <button data-aba="robo">⚙️ Configurações</button>
+  </nav>
+
+  <main>
+    <!-- CONEXÃO -->
+    <section id="aba-conexao" class="aba ativa">
+      <div class="cartao centro">
+        <h2>Conectar ao WhatsApp</h2>
+        <div id="conexao-conteudo">Carregando...</div>
+      </div>
+      <div class="cartao">
+        <h3>Como conectar</h3>
+        <ol>
+          <li>Abra o WhatsApp no celular.</li>
+          <li>Toque em <b>⋮ Mais opções</b> (Android) ou <b>Configurações</b> (iPhone) → <b>Aparelhos conectados</b>.</li>
+          <li>Toque em <b>Conectar um aparelho</b> e aponte para o QR Code acima.</li>
+        </ol>
+        <p class="aviso">⚠️ Esta conexão não é oficial. Use com moderação e de preferência um número secundário, para evitar bloqueios.</p>
+      </div>
+    </section>
+
+    <!-- CONHECIMENTO -->
+    <section id="aba-conhecimento" class="aba">
+      <div class="cartao">
+        <h2>Descrição</h2>
+        <p class="dica">Escreva aqui tudo o que o robô precisa saber: o que você faz, horários, preços, endereço, formas de pagamento, regras... Use títulos e linhas como <code>Horário: 8h às 18h</code> para a geração automática funcionar melhor.</p>
+        <textarea id="descricao" rows="12" placeholder="Ex.:&#10;Somos a Padaria Pão Quente, no centro da cidade.&#10;&#10;Horário: segunda a sábado, das 6h às 20h&#10;Endereço: Rua das Flores, 123 - Centro&#10;Pagamento: Pix, cartão e dinheiro&#10;&#10;Produtos&#10;- Pão francês&#10;- Bolos sob encomenda"></textarea>
+        <button id="salvar-descricao" class="principal">Salvar descrição</button>
+        <span id="msg-descricao" class="ok"></span>
+      </div>
+
+      <div class="cartao">
+        <h2>Documentos</h2>
+        <p class="dica">Aceita PDF, Word (.docx), TXT, Markdown e CSV.</p>
+        <label class="upload">
+          <input type="file" id="arquivos" multiple accept=".pdf,.docx,.txt,.md,.csv" />
+          <span>📎 Clique para escolher arquivos</span>
+        </label>
+        <div id="msg-upload"></div>
+        <ul id="lista-documentos" class="lista"></ul>
+      </div>
+    </section>
+
+    <!-- PERGUNTAS -->
+    <section id="aba-perguntas" class="aba">
+      <div class="cartao">
+        <h2>Gerar perguntas automaticamente</h2>
+        <p class="dica">O robô lê a descrição e os documentos e sugere perguntas e respostas. Você revisa, edita e aprova.</p>
+        <div class="linha">
+          <button id="gerar-regras" class="principal">⚡ Gerar automaticamente</button>
+          <button id="gerar-ia" class="secundario" title="Precisa da chave da IA no arquivo .env">✨ Gerar com IA</button>
+        </div>
+        <div id="sugestoes"></div>
+      </div>
+
+      <div class="cartao">
+        <h2>Nova pergunta</h2>
+        <input id="nova-pergunta" placeholder="Pergunta. Ex.: Vocês abrem domingo?" />
+        <input id="nova-variacoes" placeholder="Outras formas de perguntar (separe por ;). Ex.: abre domingo; funciona no domingo" />
+        <textarea id="nova-resposta" rows="3" placeholder="Resposta"></textarea>
+        <button id="adicionar-pergunta" class="principal">Adicionar</button>
+      </div>
+
+      <div class="cartao">
+        <div class="linha entre">
+          <h2>Perguntas cadastradas (<span id="total-perguntas">0</span>)</h2>
+          <div class="linha">
+            <input id="filtro-perguntas" placeholder="🔍 Buscar..." />
+            <button id="apagar-todas" class="perigo">Apagar todas</button>
+          </div>
+        </div>
+        <div id="lista-perguntas"></div>
+      </div>
+    </section>
+
+    <!-- TESTAR -->
+    <section id="aba-testar" class="aba">
+      <div class="whats">
+        <div class="whats-topo">
+          <div class="avatar">🤖</div>
+          <div><b id="whats-nome">Assistente</b><small>online</small></div>
+          <button id="limpar-chat" title="Limpar conversa">🗑️</button>
+        </div>
+        <div id="chat" class="whats-chat"></div>
+        <form id="form-chat" class="whats-rodape">
+          <input id="mensagem" placeholder="Digite uma mensagem" autocomplete="off" />
+          <button type="submit">➤</button>
+        </form>
+      </div>
+      <p class="dica centro">Teste aqui como o robô responde antes de usar no WhatsApp de verdade. Abaixo de cada resposta aparece de onde ela veio.</p>
+    </section>
+
+    <!-- CONFIGURAÇÕES -->
+    <section id="aba-robo" class="aba">
+      <div class="cartao">
+        <h2>Configurações do robô</h2>
+        <label class="chave"><input type="checkbox" id="cfg-ativo" /> <b>Robô ligado</b> (responde as mensagens que chegam no WhatsApp)</label>
+        <label>Nome do robô <input id="cfg-nome" /></label>
+        <label>Mensagem de boas-vindas (quando a pessoa diz "oi", "bom dia"...)<textarea id="cfg-boasvindas" rows="2"></textarea></label>
+        <label>Mensagem quando não souber responder<textarea id="cfg-padrao" rows="2"></textarea></label>
+        <label>Jeito de falar / instruções (usado quando a IA está ativa)<textarea id="cfg-instrucoes" rows="3"></textarea></label>
+        <label>Esperar antes de responder (segundos) <input id="cfg-atraso" type="number" min="0" max="30" /></label>
+        <label class="chave"><input type="checkbox" id="cfg-grupos" /> Não responder em grupos</label>
+        <label class="chave"><input type="checkbox" id="cfg-ia" /> Usar IA quando a chave estiver configurada</label>
+        <label>Números que o robô deve ignorar (um por linha, com DDD)<textarea id="cfg-ignorados" rows="3" placeholder="11999998888"></textarea></label>
+        <button id="salvar-config" class="principal">Salvar</button>
+        <span id="msg-config" class="ok"></span>
+      </div>
+    </section>
+  </main>
+
+  <template id="tpl-pergunta">
+    <div class="pergunta">
+      <div class="pergunta-cabecalho">
+        <input class="p-pergunta" />
+        <span class="etiqueta"></span>
+      </div>
+      <input class="p-variacoes" placeholder="Variações (separe por ;)" />
+      <textarea class="p-resposta" rows="2"></textarea>
+      <div class="linha acoes"></div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
