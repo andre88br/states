@@ -87,3 +87,85 @@ Mais de 50 anos depois, o caso continua sem solução.
 👉 Me segue pro próximo mistério.
 
 #misterio #mascarasdechumbo #niteroi #casosreais #misteriobrasileiro #teorias #ufologia #ovni #misterionaoresolvido #reels #curiosidades
+
+---
+
+## ⛵ O Navio Fantasma Mary Celeste
+
+### Parte 1 de 4
+Oceano Atlântico, 1872. Um navio encontrado navegando SOZINHO... sem nenhuma das 10 pessoas a bordo. 🌊
+
+Comida pra 6 meses, roupas, objetos pessoais... tudo no lugar. Menos uma coisa.
+
+👉 Me segue pra não perder a Parte 2.
+💬 O que você acha que estava faltando?
+
+#misterio #maryceleste #naviofantasma #casosreais #historiasreais #casosmisteriosos #misterionaoresolvido #oceano #curiosidades #reels
+
+### Parte 2 de 4
+Eles abandonaram o navio por conta própria. Mas... por quê? 🤔
+
+O navio não estava afundando. E o último registro do diário foi perto dos Açores.
+
+👉 Viu a Parte 1? Tá no perfil!
+
+#misterio #maryceleste #naviofantasma #casosreais #historiasreais #casosmisteriosos #acores #misterionaoresolvido #curiosidades #reels
+
+### Parte 3 de 4
+Você conhece a lenda do chá ainda quente na mesa? ☕
+
+Ela foi INVENTADA... pelo criador de Sherlock Holmes. 🕵️
+
+👉 Amanhã: as teorias do que realmente aconteceu.
+
+#misterio #maryceleste #naviofantasma #sherlockholmes #conandoyle #casosreais #historiasreais #curiosidades #misterionaoresolvido #reels
+
+### Parte 4 de 4 (final)
+Piratas? Motim? Monstro marinho? Ou um medo que custou 10 vidas? ⚓
+
+💬 Qual teoria você acha mais provável? Comenta aqui!
+👉 Me segue pro próximo mistério.
+
+#misterio #maryceleste #naviofantasma #teorias #casosreais #historiasreais #misterionaoresolvido #oceano #curiosidades #reels
+
+---
+
+## 👽 O ET de Varginha
+
+### Parte 1 de 4
+Varginha, MG, 1996. Três jovens dizem ter visto uma criatura de pele marrom e OLHOS VERMELHOS agachada num muro. 👁️👁️
+
+O caso mais famoso da ufologia brasileira começa aqui.
+
+👉 Me segue pra não perder a Parte 2.
+💬 Você é de Minas? Já tinha ouvido falar?
+
+#misterio #etdevarginha #varginha #minasgerais #ufologia #ovni #extraterrestre #casosreais #historiasreais #misteriobrasileiro #reels
+
+### Parte 2 de 4
+Bombeiros, caminhões do Exército, hospital... e um segredo? 🚒🪖
+
+Os relatos que transformaram Varginha na cidade do ET.
+
+👉 Viu a Parte 1? Tá no perfil!
+
+#misterio #etdevarginha #varginha #ufologia #ovni #extraterrestre #casosreais #misteriobrasileiro #minasgerais #reels
+
+### Parte 3 de 4
+O Exército investigou o caso. E a conclusão foi surpreendente. 📁
+
+Mas as testemunhas nunca aceitaram essa explicação.
+
+👉 Amanhã: o que ficou desse mistério.
+
+#misterio #etdevarginha #varginha #ufologia #exercito #casosreais #misteriobrasileiro #minasgerais #investigacao #reels
+
+### Parte 4 de 4 (final)
+Hoje Varginha tem até caixa d'água em forma de disco voador. 🛸
+
+Mas a pergunta continua: foi um ET... ou um grande engano?
+
+💬 Você acredita? Comenta SIM ou NÃO!
+👉 Me segue pro próximo mistério.
+
+#misterio #etdevarginha #varginha #ufologia #ovni #extraterrestre #discovoador #misteriobrasileiro #minasgerais #curiosidades #reels
