@@ -31,9 +31,9 @@ PARTES={
 FINAL={1:[("CONTINUA NA",(255,255,255)),("PARTE 2",(255,210,40))],2:[("CONTINUA NA",(255,255,255)),("PARTE 3",(255,210,40))],
 3:[("CONTINUA NA",(255,255,255)),("PARTE FINAL",(255,210,40))],4:[("VOCÊ ACREDITA",(255,255,255)),("NO ET?",(255,60,60)),("COMENTA AÍ",(255,210,40))]}
 FINAL_Y={}
-FON={"1996":"mil novecentos e noventa e seis"}
+FON={"1996":"mil novecentos e noventa e seis","ET":"etê"}
 NUM={"mil novecentos e noventa e seis":"1996"}
-VOLTA={}
+VOLTA={"etê":"ET","Etê":"ET"}
 DEST={"VARGINHA":"y","MINAS":"y","GERAIS":"y","1996":"y","CRIATURA":"r","TRÊS":"y","JANEIRO":"y","CHOVIDO":"b","BALDIO":"y","AGACHADA":"r","MARROM":"y","OLEOSA":"y","CALOMBOS":"y","VERMELHOS":"r",
 "APAVORADAS":"r","SUMIDO":"r","CHEIRO":"y","BOMBEIROS":"r","CAPTURADO":"r","CAMINHÕES":"g","EXÉRCITO":"g","HOSPITAL":"b","SEGREDO":"r","POLICIAL":"b","MORREU":"r","INFECÇÃO":"r",
 "IMPRENSA":"y","ET":"g","SURPREENDENTE":"r","MUDINHO":"y","AGACHADO":"y","ROTINA":"y","NUNCA":"r","ENGANO":"y","DISCO":"g","VOADOR":"g","DOCUMENTOS":"y","DIVULGADOS":"r","CÉTICOS":"b","MEDO":"r","BOATOS":"y","FAMA":"y","MESMA":"r","HISTÓRIA":"y"}
