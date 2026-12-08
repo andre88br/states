@@ -5,7 +5,7 @@
 2. Num sábado de agosto, um jovem procurava uma pipa no Morro do Vintém, quando encontrou algo no meio do mato.
 3. Ali, deitados lado a lado, estavam dois homens mortos, vestindo terno e capa de chuva.
 4. No rosto, os dois usavam máscaras feitas de chumbo, cobrindo os olhos.
-5. Ao lado deles, havia um bilhete com instruções muito estranhas. Dezesseis e trinta, estar no local determinado. Dezoito e trinta, ingerir cápsulas. Após efeito, proteger metais. Aguardar sinal, máscara.
+5. Ao lado deles, havia um bilhete com instruções muito estranhas. O bilhete dizia assim: dezesseis e trinta, estar no local determinado, dezoito e trinta, ingerir cápsulas, após efeito, proteger metais, aguardar sinal, máscara.
 6. E naquela mesma semana, moradores da região disseram ter visto uma luz laranja flutuando sobre o morro.
 7. Mas quem eram esses homens? E o que eles foram fazer naquele morro? Me segue, e não perde a parte dois.
 
